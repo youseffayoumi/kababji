@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Kababji_Become_franchise</title>
+</head>
+<body  class="show-footer-page">
+
+    <header class="navbar">
+        <!-- logo -->
+        <div class="logo">
+            <a href="opening_page.html">
+                <img src="Layer_1 (1).png" alt="Kababji Logo">
+            </a>
+        </div>
+
+        <nav class="nav-links">
+            <a href="About_us.html">About us</a>
+            <a href="Locations.html">Locations</a>
+            <a href="#">Menu</a>
+            <a href="careers_page.html">Careers</a>
+            <a href="Franchise_page.html">Franchise</a>
+            <a href="contact_us_page.html" style="color: red;">Contact us</a>
+        </nav>
+        <div class="hamburger-menu" id="hamburgerBtn">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+        <div class="mobile-drawer" id="mobileDrawer">
+    <button class="close-btn" id="closeBtn">&times;</button>
+
+    <div class="drawer-actions">
+        <a href="#" class="btn btn-order"><img src="Group 64.png" class="img-order"></a>
+        <a href="#" class="btn btn-phone"><img src="Group 234.png" class="img-phone"></a>
+        <a href="#" class="btn btn-location"><img src="Group 61.png" class="img-location"></a>
+    </div>
+
+    <div class="drawer-links">
+        <a href="About_us.html">About us</a>
+        <a href="Locations.html">Locations</a>
+        <a href="#">Menu</a>
+        <a href="careers_page.html">Careers</a>
+        <a href="Franchise_page.html">Franchise</a>
+        <a href="contact_us_page.html">Contact us</a>
+    </div>
+
+    <div class="drawer-apps">
+        <a href="#"><img src="Group 1.png" alt="App Store"></a>
+        <a href="#"><img src="Badge.png" alt="Google Play"></a>
+    </div>
+
+    <div class="drawer-socials">
+        <a href="#"><img src="youtub.png" alt=""></a>
+        <a href="#"><img src="tiktok.png" alt=""></a>
+        <a href="#"><img src="x.png" alt=""></a>
+        <a href="#"><img src="facebook.png" alt=""></a>
+        <a href="#"><img src="insta.png" alt=""></a>
+    </div>
+</div>
+
+<div class="drawer-overlay" id="drawerOverlay"></div>
+
+        <div class="nav-actions">
+            <div class="social-icons">
+                <a href="#"><img src="Group 62.png"></a>
+            </div>
+
+            <a href="#" class="btn-order">
+                <img src="Group.png"> ORDER NOW
+            </a>
+
+            <a href="tel:1590" class="btn-phone">
+                <img src="Group 66.png"> 1590
+            </a>
+
+            <a href="#" class="btn-location">
+                <img src="image 8.png"> LEBANON
+            </a>
+        </div>
+    </header>
+
+    <section class="career_page"></section>
+
+    <section class="info_contact">
+        <div class="logo_contact">
+            <img src="Group 112.png">
+            <h1>CONTACT US</h1>
+            <img src="Group 112.png">
+        </div>
+        <p style="text-align: center;">9th floor, Mallah building, Highway Jal El-Dib (Metn)</p>
+        <p class="p-contact-us"><a href="tel"><span style="color: red;">Tel.</span> +961 4 723 111 </a> <span class="separator">|</span> <a href="Email"><span style="color: red;">Email</span>  info@kababji.com</a></p>
+        <div class="franchise-application">    
+           <form class="application-form">
+        <div class="contact-us-form">
+    <div class="form-group inline-select-group">
+        <div class="select-inline-wrapper">
+            <select name="type_of_message" required>
+                <option value="" disabled selected hidden>Type of message</option>
+                <option value="general">General Inquiry</option>
+                <option value="feedback">Feedback</option>
+                <option value="support">Support</option>
+            </select>
+            <span class="inline-arrow">▼</span>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <input type="text" name="full_name" placeholder="Full Name" class="form-input">
+    </div>
+
+    <div class="form-group">
+        <input type="email" name="email" placeholder="Email" class="form-input">
+    </div>
+
+    <div class="form-group phone-group">
+        <div class="custom-country-select" id="countryDropdown">
+            <div class="selected-option">
+                <img src="image 18.png" alt="Flag" class="flag-img">
+                <span class="code-text">+961</span>
+                <span class="arrow">▼</span>
+            </div>
+            <div class="options-list">
+                <div class="option" data-code="+961" data-flag="image 18.png">
+                    <img src="image 18.png" alt="LB"> <span>+961</span>
+                </div>
+                <div class="option" data-code="+966" data-flag="image 18.png">
+                    <img src="image 18.png" alt="SA"> <span>+966</span>
+                </div>
+                <div class="option" data-code="+971" data-flag="image 18.png">
+                    <img src="image 18.png" alt="AE"> <span>+971</span>
+                </div>
+                <div class="option" data-code="+20" data-flag="image 18.png">
+                    <img src="image 18.png" alt="EG"> <span>+20</span>
+                </div>
+            </div>
+        </div>
+        <input type="hidden" name="country_code" id="countryCodeInput" value="+961">
+        <input type="tel" id="phone" name="phone" placeholder="71 123 456" class="phone-input">
+    </div>
+
+    <div class="form-group message-group">
+    <input type="text" name="message" placeholder="Message" class="form-input message-input">
+</div>
+
+    <div class="full-width button-container-contact">
+                <button type="submit" class="submit-btn-contact"><img src="send.png"></button>
+            </div>
+</div>
+    </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-logo">
+            <img src="Layer_1 (1).png" alt="Kababji Logo">
+        </div>
+
+         <div class="footer-second">
+    <div class="footer-links">
+        <a href="About_us.html">About Us</a>
+        <a href="#">Our Menu</a>
+        <a href="Locations.html">Locations</a>
+    </div>
+    <div class="footer-links">
+        <a href="careers_page.html">Careers</a>
+        <a href="Franchise_page.html">Franchise</a>
+    </div>
+    <div class="footer-apps">
+        <a href="#"><img src="appstore.png" alt="App Store"></a>
+        <a href="#"><img src="Badge.png" alt="Google Play"></a>
+    </div>
+</div>
+
+        <div class="footer-social">
+            <a href="#"><img src="youtub.png"></a>
+            <a href="#"><img src="x.png"></a>
+            <a href="#"><img src="tiktok.png"></a>
+            <a href="#"><img src="facebook.png"></a>
+            <a href="#"><img src="insta.png"></a>
+        </div>
+    </footer>
+
+    <script>
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const closeBtn = document.getElementById('closeBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const drawerOverlay = document.getElementById('drawerOverlay');
+
+    hamburgerBtn.addEventListener('click', () => {
+        mobileDrawer.classList.add('active');
+        drawerOverlay.classList.add('active');
+    });
+
+    const closeMenu = () => {
+        mobileDrawer.classList.remove('active');
+        drawerOverlay.classList.remove('active');
+    };
+
+    closeBtn.addEventListener('click', closeMenu);
+    drawerOverlay.addEventListener('click', closeMenu);
+</script>
+</body>
+</html>
